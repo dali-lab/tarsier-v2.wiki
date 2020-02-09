@@ -14,3 +14,10 @@ Welcome to the tarsier-v2 week by week!
 **Week 5**
 * Forest scene with newer low-poly assets (not fully populated yet) ![](https://i.imgur.com/u46LsOt.jpg)
 
+**Week 6**
+
+**Week 7**
+
+**Week 8**
+
+**Week 9**
