@@ -2,6 +2,7 @@ Welcome to the tarsier-v2 week by week!
 
 Week 3
 * First attempt at a red-green colorblind shader ![](https://i.imgur.com/Js1W79Q.png)
+* Sketches of new forest assets ![](https://i.imgur.com/N8wT1QY.png)
 
 Week 4
 * Sketches of new river/cliff layout ![](https://i.imgur.com/dlzTABT.jpg)
