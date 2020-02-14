@@ -15,7 +15,7 @@ Welcome to the tarsier-v2 week by week!
 * Forest scene with newer low-poly assets (not fully populated yet) ![](https://i.imgur.com/u46LsOt.jpg)
 
 **Week 6**
-* 266 plant life items with 72 FPS ![](https://imgur.com/a/Fzn6f8s.jpg)
+* 266 plant life items with 72 FPS ![](https://imgur.com/a/Fzn6f8s.jpg)![](https://i.imgur.com/nErY5HC.jpg)
 
 **Week 7**
 
