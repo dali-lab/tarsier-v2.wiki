@@ -20,7 +20,7 @@ Welcome to the tarsier-v2 week by week!
 **Week 7**
 
 **Week 8**
-* Initial lobby flow ![](https://imgur.com/a/ymkCop4)
-
+* Initial lobby flow
+![](https://i.imgur.com/y8YngeN.gif)
 
 **Week 9**
