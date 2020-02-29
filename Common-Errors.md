@@ -7,7 +7,7 @@
 
 #### Problem 2
 
-* **Problem:** The gray Unity screen appears in the headset and it doesn't load any further
+* **Problem:** The gray Made with Unity screen appears in the headset and it doesn't load any further
 * **Things to check:**
   * Is the `SDKSetupSwitcher` deleted from your scenes? It must be deleted in order for the project to load properly in the headset.
   * Check the `VRTK_SDK Manager` script on the `VRTK_SDK Manager` game object. Is `Auto Manage VR Settings` and `Auto Load` checked? They must be in order for the project to load properly in the headset.
