@@ -1,4 +1,4 @@
-## List of commonly encountered bugs
+## List of commonly encountered bugs and how to fix them
 
 #### Problem 1
 * **Problem**: A message like: `failed to install TGTutorial.apk: Failure [INSTALL_FAILED_UPDATE_INCOMPATIBLE: Package com.DefaultCompany.tarsier1 signatures do not match the previously installed version; ignoring!]`
