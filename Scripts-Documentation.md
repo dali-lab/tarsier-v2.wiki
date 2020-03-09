@@ -1,15 +1,24 @@
-Scene switch panel
-   * REQUIRES EVENTSYSTEM (an object) TO WORK
-   * RightControllerScriptAlias needs UI pointer to interact with canvas
-
 LeftControllerScriptAlias
    * Attached scripts
-       * Controller_Menu_Popup
-          * Vision: CenterEyeAnchor object of Oculus
-          * Tracks the center of the headset
-          * Where the vision changes are: Depth of field, Colorblind
-      * Scene Panel: SceneSwitchPanel object
-          * Popup panel for switching to different scenes
+    * VRTK_ControllerEvents: listens for input from the controller
+    * leftControls Script: deals with functionality of the exit panel (to get out of the forest)
+    * HighlightControls Script: deals with the button highlights on button touch
+       * Uncheck right hand, drag highlight prefab (what will show on button touch) to Highlight Object slot
+RightControllerScriptAlias
+* Attached scripts
+   * VRTK_ControllerEvents: listens for input from the controller
+   * VRTK_Pointer: functionality of laser that appears on trigger press
+      * TURN ON ENABLE TELEPORT
+      * Drag the RightControllerScriptAlias object to the pointer renderer, set activation button to trigger press, check hold button to activate
+  * VRTK_StraightPointerRenderer: appearance of lase that appears on trigger press
+  * VRTK_InteractGrab: allows grabbing of objects that have an InteractableObject Script on it
+     * Set Grab Button to Grip Press, drag the RightControllerScriptAlias object to both the Controller Events and Interact Touch
+  * Interact Touch: Needed for grab to work
+  * VRTK_UIPointer: allows interactions with the exitPanel
+  * rightControls Script: changes materials, audio, and brightness when switching visions
+  * HighlightControls Script: deals with the button highlights on button touch
+     * Check right hand, drag highlight prefab (what will show on button touch) to Highlight Object slot
+
 Children
 * InstructionsL
    * A series of canvases, each is a label of the button
