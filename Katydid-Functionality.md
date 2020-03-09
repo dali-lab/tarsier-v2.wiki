@@ -15,9 +15,5 @@
     * Two kinds of katydids: Human version and tarsier version of Cocconotus Wheeleri and Agracia Festae’s sounds
     * Audio source attached uses Cocconotus Wheeleri
 
-Human/Tarsier versions
-Can be found https://drive.google.com/drive/u/0/folders/1lbnJ7iyckt4IiYtmRCbaiP7cZOJuBHM5
-Attached to katydid, katydid_tree prefab
-Katydid: Cocconotus Wheeleri
-Katydid_tree: Agracia Festae
-Right Controls Script on the RightControllerScriptAlias swaps human/tarsier versions of katydid sounds when switching between human and tarsier visions
+* Human/Tarsier versions can be found here: https://drive.google.com/drive/u/0/folders/1lbnJ7iyckt4IiYtmRCbaiP7cZOJuBHM5
+* Right Controls Script on the RightControllerScriptAlias swaps human/tarsier versions of katydid sounds when switching between human and tarsier visions
