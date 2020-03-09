@@ -7,10 +7,10 @@ LeftControllerScriptAlias
 RightControllerScriptAlias
 * Attached scripts
    * VRTK_ControllerEvents: listens for input from the controller
-   * VRTK_Pointer: functionality of laser that appears on trigger press
+   * VRTK_Pointer: Allows teleport with trigger on right hand
       * TURN ON ENABLE TELEPORT
       * Drag the RightControllerScriptAlias object to the pointer renderer, set activation button to trigger press, check hold button to activate
-  * VRTK_StraightPointerRenderer: appearance of lase that appears on trigger press
+  * VRTK_StraightPointerRenderer: Shows the laser when pointing at things
   * VRTK_InteractGrab: allows grabbing of objects that have an InteractableObject Script on it
      * Set Grab Button to Grip Press, drag the RightControllerScriptAlias object to both the Controller Events and Interact Touch
   * Interact Touch: Needed for grab to work
@@ -20,30 +20,10 @@ RightControllerScriptAlias
      * Check right hand, drag highlight prefab (what will show on button touch) to Highlight Object slot
 
 Children
-* InstructionsL
-   * A series of canvases, each is a label of the button
 * OculusTouchForQuestAndRiftS_Left
    * Controller model for the left hand
-* RightControllerScriptAlias
-   * Attached scripts
-* VRTK_Pointer
-   * Allows teleport with trigger on right hand
-* VRTK_UI Pointer
-   * Allows interaction with UI panels (scene switch panel)
-* VRTK_Straight Pointer Renderer
-   * Shows the laser when pointing at things
-* Right Controls
-   * Panel: Teach Control object
-   * Instruction panel in front of face in each scene (welcome to…)
-   * Controls L: InstructionsL object
-* Words attached to the left controller
-   * Controls R: InstructionsR object
-* Words attached to right controller
-   * Children
-   * InstructionsR
-* A series of canvases, each is a label of the button
 * OculusTouchForQuest And RiftS_Right
-* Controller model for the right hand
+   * Controller model for the right hand
 
 * Blurring / focusing changes 
 * We completely replaced the old script with two new scripts. Both scripts should be placed on the CenterEyeAnchor in the OVRCameraRig in the VRTK_SDKManager, and the DOFObject should be placed anywhere in the scene
