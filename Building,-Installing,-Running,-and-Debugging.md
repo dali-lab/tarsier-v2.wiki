@@ -1,0 +1,16 @@
+### How to build and install
+
+1. Make sure the `SDKSetupSwitcher` is not part of your scene. If it is, it *will not run in the headset*
+2. Go to `File -> Build Settings`. Make sure you are on the Android Platform. Click `Player Settings`.
+3. Make sure your Company Name at the top of the window is the same as the package name under Identification in Other Settings. The Product Name is the name that you will see in the headset when you look for your build.
+3. After the file has built, open command prompt and make sure you are in the directory where your built apk is. Connect the Oculus Quest headset to your computer. Run `adb install -r {replace apk file name here}`
+
+### Running 
+
+1. Put the Oculus Quest headset on. Make sure it is in developer mode and that it is the one you have installed your build on. 
+2. Create a guardian. Then, at the bottom navigation bar, click library. On the left panel, click unknown sources and your build should show up there, with the name that you had as the Product Name.
+3. Click your build. This will run it.
+
+### Debugging
+* You can run `adb logcat -s VrApi` on your computer while the Quest is connected to the laptop to get information like FPS, etc. 
+* Follow this link: https://developer.oculus.com/documentation/unity/unity-sf-debugui/ to use the debug UI that Oculus provides
