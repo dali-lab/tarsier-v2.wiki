@@ -13,7 +13,11 @@ Drag your custom Pipeline Asset under `Scriptable Render Pipeline Settings`.
 ### 4. Modifying the renderer  
 Select your forward renderer and view it in the inspector.  
 To add renderer features, click the `Add Renderer Features` button at the bottom.
-### 5. Changing renderer feature order  
+
+# Using Renderer Features
+### Enabling & Disabling features
+To enable or disable a renderer feature, click the check box to the left of its name in the Forward Renderer's inspector window.
+### Changing renderer feature order  
 To change the order that renderer features execute in, right click their box in the Forward Renderer's inspector window, and select `Move Up` or `Move Down`.  
 
 # Blitting  
