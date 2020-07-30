@@ -20,5 +20,6 @@
 #### Weird shadows
 * **Problem"": Do you see weird shadows that move with you when you pan in the editor or move your head in the headset like this?
 ![](https://media.giphy.com/media/hqxBF9m0ZG8D73Zo20/giphy.gif)
+[Gif](https://media.giphy.com/media/hqxBF9m0ZG8D73Zo20/giphy.gif)
 
-* **Solution**: Find the render pipeline asset in your files (locate it via project settings --> graphics --> click on the asset in the scriptable render pipeline settings box). Open it in the inspector, open the shadows dropdown, and increase the number for distance.
+* **Solution**: Find the render pipeline asset in your files (locate it via `project settings --> graphics --> click on the asset in the scriptable render pipeline settings box`). Open it in the inspector, open the shadows dropdown, and increase the number for distance.
