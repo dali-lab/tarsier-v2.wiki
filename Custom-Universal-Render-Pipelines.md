@@ -1,3 +1,10 @@
+# Basic Information
+A render pipeline is a collection of settings Unity uses to render objects.  
+Unity’s Scriptable Render Pipeline (SRP) is a feature that allows you to control rendering via C# scripts.
+SRP is the technology that underpins the Universal Render Pipeline (URP), the render pipeline we are using for this project.  
+Custom URP assets have one or more Forward Renderers. While the asset itself has general rendering settings, each Forward Renderer contains the pipeline itself. Every URP asset has a default Forward Renderer that controls general rendering, but each camera in the scene can select a Forward Renderer from the list in the URP asset to override the default.  
+A Forward Renderer's pipeline is composed of Renderer Features. These are individual items in the pipeline that somehow modify how the scene is rendered. For example, the default Renderer Feature can override objects' materials.  
+  
 # Setting up a Custom Universal Render Pipeline
 ### 1. Install the Universal RP package  
 Go to `Window -> Package Manager` to open the package manager.  
