@@ -1,7 +1,7 @@
 ## Core Prefabs
 There are a few prefabs that every scene should have. These are:
 - **OVRCameraRig**: This is your main VR camera and allows the player to see in VR and also contains the models for the Oculus Touch Controllers. 
-- **InputManager**: This is a wrapper for the OculusSDK that manages inputs. There are a few functions that allow you to attach callbacks when certain buttons are pressed/touched. 
+- **[InputManager](https://github.com/dali-lab/tarsier-v2/wiki/Input-Manager)**: This is a wrapper for the OculusSDK that manages inputs. There are is a function that allows you to attach callbacks when certain buttons are pressed/touched. 
 - **AnimalManager**: This is in charge of switching between animal prefabs. You need to drag in the specific animal prefabs that this scene supports
 - **Animal Prefabs**: These are game objects that contain the vision and movement information for an animal. Animal Prefabs should include `AnimalController.cs`, `AnimalVision.cs`, `AnimalMovement.cs`. In the inspector for the `AnimalVision.cs` and `AnimalMovement.cs` scripts on each animal, choose the vision effects and movement that you want to apply for that animal.
 
