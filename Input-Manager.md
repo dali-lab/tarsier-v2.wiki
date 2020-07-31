@@ -8,7 +8,7 @@ Before you can start using the input manager, you must:
 1. Drag the `InputManager` prefab into your scene.
 2. In the script that you want to access in the input manager script, save a reference to `InputManager.Instance`.
 
-In `Assets -> Scenes` you can find the `Input` scene, which demos how to use the Input Manager.
+**Example Scene**: In `Assets -> Scenes` you can find the `Input` scene, which demos how to use the Input Manager.
 
 ## Attaching Callbacks
 To attach callback functions that will be called whenever a specific input is detected, you will need to use the `AttachInputHandler` function of `InputManager.cs`. However, depending on the type of input you want to detect, you will want to call the function with a different signature. The `AttachInputHandler` often uses defined enums in `InputManager.cs`, and you can find more information about the InputManager enums [here](#Enums).
@@ -16,13 +16,13 @@ To attach callback functions that will be called whenever a specific input is de
 ### Press/Touch/Release
 If all you need is to call a function whenever a button is pressed/touched/released, you can use the simplest function signature: `AttachInputHandler(Action callback, InputState state, Button button)`. The `callback` you need to pass in is a function that does not take in any parameters at all. `state` is the input state you want to detect (`ON_PRESS`, `ON_TOUCH`, `ON_RELEASE`, `ON_TOUCH_RELEASE`), and the `button` is the specific button you are checking for. 
 
-#### Example:
+#### Example Usage:
 If I had a parameter-less function in my script called `TurnCubeRed` that I wanted to be called whenever button A is pressed, I would do the following: `InputManager.Instance.AttachInputHandler(TurnCubeRed, InputState.ON_PRESS, Button.A)`; 
 
 ### Detecting force applied
 On the Oculus Touch Controllers, you can access the force currently applied on the trigger and grip buttons. If you would like to access this information, you must use the `AttachInputHandler(Action<float> callback, Trigger trigger)` or `AttachInputHandler(Action<float> callback, Grip grip)` function depending on whether you want to monitor the trigger or grip button. You would pass in a function that takes a float as a parameter, and pass in the type of Trigger or Grip you want to monitor. The float that will be passed to your function will range from `0.0 to 1.0`, with 0.0 being not pressed at all and 1.0 being fully pressed. 
 
-#### Example:
+#### Example Usage:
 If I had a function `TurnCubeRed(float force)` where I check if the right hand trigger force is greater than 0.5 before turning my cube red, I would attach it to the Input Manager like so: `InputManager.Instance.AttachInputHandler(TurnCubeRed, Trigger.RIGHT);`.
 
 ### Getting joystick information
@@ -39,5 +39,26 @@ If you want to use a boolean check to see if a button is being pressed or touche
 
 ## Enums
 
+### Button
+* `A`: A button on the right hand
+* `B`: B button on the right hand
+* `X`: X button on the left hand
+* `Y`: Y button on the left hand
+* `RIGHT_TRIGGER`: index finger trigger button on the right controller
+* `LEFT_TRIGGER`: index finger trigger button on the left controller
+* `RIGHT_GRIP`: grip button on the right controller
+* `LEFT_GRIP`: grip button on the left controller
+* `RIGHT_JOYSTICK`: joystick on the right controller
+* `LEFT_JOYSTICK`: joystick on the left controller
 
- 
+### Trigger
+* `RIGHT`: Trigger on the right controller
+* `LEFT`: Trigger on the left controller
+
+### Grip
+* `RIGHT`: Grip on the right controller
+* `LEFT`: Grip on the left controller
+
+### Joystick
+* `RIGHT`: Joystick on the right controller
+* `LEFT`: Joystick on the left controller
