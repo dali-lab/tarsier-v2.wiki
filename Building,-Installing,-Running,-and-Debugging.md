@@ -5,6 +5,8 @@
 3. Make sure the proper XR plugin management is installed. Go to `Edit -> Project Settings -> XR Plug-in Management` and click install if it isn't already. Then check the `Oculus` box to install Oculus utilities. On the left sidebar select `Oculus' under `XR Plug-in Management` and check `V2 Signing (Quest)`
 4. After the file has built, open command prompt and make sure you are in the directory where your built apk is. Connect the Oculus Quest headset to your computer. Run `adb install -r {replace apk file name here}`
 
+Note: Make sure your build settings are properly configured by following [this page](https://developer.oculus.com/documentation/unity/unity-conf-settings/).
+
 ### Running 
 
 1. Put the Oculus Quest headset on. Make sure it is in developer mode and that it is the one you have installed your build on. 
