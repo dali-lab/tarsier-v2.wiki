@@ -29,7 +29,7 @@
 
 * **Solution**: Most likely, it's the `ProjectSettings/XRSettings.asset` that has something weird happening. Uninstalling and re-installing packages while making sure your build settings are correct should fix this.
 
-1. Go to `Window -> Package Manager` and uninstall all XR-related installed packages.
+1. Go to `Window > Package Manager` and uninstall all XR-related installed packages.
 2. Re-install the XR Plugin Management
 3. Go to your player settings (`File > Build Settings > Player Settings`). Under `XR Settings` make sure that `Virtual Reality Supported` is **not checked**, because this options is deprecated.
 4. In your project settings, go to `XR Plug-in Management`. Make sure you are on the Android tab and check `Oculus`. This should automatically install the Oculus XR plugin. 
