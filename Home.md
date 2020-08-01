@@ -1,7 +1,7 @@
 # Starting Out
 Here are some pages that may be helpful when starting out:
 - [Creating a new scene](https://github.com/dali-lab/tarsier-v2/wiki/Creating-a-new-scene): simple guide for starting a new scene.
-- [Information Flow and Architecture](https://github.com/dali-lab/tarsier-v2/wiki): shows how different prefabs and scripts connect to each other
+- [Information Flow and Architecture](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow-and-Architecture): shows how different prefabs and scripts connect to each other
 - [Building, Installing, and Debugging](https://github.com/dali-lab/tarsier-v2/wiki/Building,-Installing,-Running,-and-Debugging): How to build and install onto your Oculus Quest, and how to debug things like frame rate when running the app.
 - [Common Errors](https://github.com/dali-lab/tarsier-v2/wiki/Common-Errors): Solutions for some common errors that you may run into 
 
