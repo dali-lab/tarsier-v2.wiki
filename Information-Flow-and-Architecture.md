@@ -1,5 +1,9 @@
 # Information Flow
 
+[Flow Chart](https://www.figma.com/file/RQXoJ7DzNuxUVa5v7UGdB6/Anivision-20X?node-id=342%3A4)
+
+## Components
+
 The primary components involved in the animal switch system are:
 * [AnimalManager prefab](#Animal-Manager)
 * [Animal Prefabs](#Animal-Prefabs)
@@ -56,6 +60,8 @@ TODO: fill this out
 
 
 # Architecture
+
+[Visual](https://www.figma.com/file/RQXoJ7DzNuxUVa5v7UGdB6/Anivision-20X?node-id=270%3A4)
 
 ## Managers and Controllers
 * `AnimalManager.cs`: Manages animal switching and notifying other scripts of animal switching
