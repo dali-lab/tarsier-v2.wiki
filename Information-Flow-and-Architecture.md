@@ -1,11 +1,11 @@
 # Information Flow
 
 The primary components involved in the animal switch system are:
-* [AnimalManager prefab](#AnimalManager)
-* [Animal Prefabs](#AnimalPrefabs)
-* [World Objects](#WorldObjects)
-* [Movement Prefabs](#MovementPrefabs)
-* [Renderer Controller](#RendererController)
+* [AnimalManager prefab](#Animal-Manager)
+* [Animal Prefabs](#Animal-Prefabs)
+* [World Objects](#World-Objects)
+* [Movement Prefabs](#Movement-Prefabs)
+* [Renderer Controller](#Renderer-Controller)
 
 ## Animal Manager
 
@@ -31,7 +31,7 @@ Add the `AnimalController.cs` script onto a game object. The required `AnimalVis
 Then, drag in all of your animal prefabs into the Animal Controllers list of the `AnimalManager.cs` script.
 
 ## World Objects
-Sometimes, the vision effects you wish to apply should differ per object (e.g. UV is a per-object effect because the amount of UV light emitted is dependent on the object). These effects are [material effects](#MaterialEffects). To use material effects, you need a `MaterialController.cs` on every object whose material you wish to change on animal switch.
+Sometimes, the vision effects you wish to apply should differ per object (e.g. UV is a per-object effect because the amount of UV light emitted is dependent on the object). These effects are [material effects](#https://github.com/dali-lab/tarsier-v2/wiki/Creating-a-New-Scene/#material-effects). To use material effects, you need a `MaterialController.cs` on every object whose material you wish to change on animal switch.
 
 #### Main Scripts
 * `MaterialController.cs`
@@ -55,5 +55,18 @@ Add the movement prefabs you want your scene to support and adjust the movement 
 TODO: fill this out
 
 
+# Architecture
 
+## Managers and Controllers
+* `AnimalManager.cs`: Manages animal switching and notifying other scripts of animal switching
+* `AnimalController.cs`: Per-animal controller. Synthesizes information from an animal's `AnimalVision.cs` and `AnimalMovement.cs` scripts so that the Animal Manager can access this information more easily.
+* `MaterialController.cs`: In charge of applying material changes to objects when animal has been switched
 
+## Base/Information Classes:
+* `MaterialEffect.cs`: Inherited by all vision effects that affect a renderer's materials.
+* `VisionParameters.cs`: class that holds all of an animal's vision information so that scripts can access that information on animal switch.
+* `MovementParameters.cs`: class that holds all of an animal's vision information so that scripts can access that information on animal switch.
+
+## Vision Effects:
+* `UV.cs`: A material effect. Inherits from `MaterialEffect.cs`. Applies UV false color to a renderer's materials by getting rid of a material's red channel, switching the green channel to the material's red channel, the blue channel to the green channel, and applying a UV amount to the blue channel.
+* `MaterialSwap.cs`: A material effect. Inherits from `MaterialEffect.cs`. Swaps out materials for the appropriate one based on animal type.
