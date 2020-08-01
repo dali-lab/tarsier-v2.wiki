@@ -6,7 +6,7 @@ There are a few prefabs that every scene should have. These are:
 - **Animal Prefabs**: These are game objects that contain the vision and movement information for an animal. Animal Prefabs should include `AnimalController.cs`, `AnimalVision.cs`, `AnimalMovement.cs`. In the inspector for the `AnimalVision.cs` and `AnimalMovement.cs` scripts on each animal, choose the vision effects and movement that you want to apply for that animal.
 
 ## Vision Effects
-There are two types of vision effects that are applied: renderer effects and material effects. renderer effects are applied to the camera and Material Effects are applied to environment objects in the scene. An example of a renderer effect is colorblindness. An example of material effects is UV, since the amount of UV emitted is different on a per-object basis.
+There are two types of vision effects that are applied: renderer effects and material effects. Renderer effects are applied to the camera and Material Effects are applied to environment objects in the scene. An example of a renderer effect is colorblindness. An example of material effects is UV, since the amount of UV emitted is different on a per-object basis. All material effects inherit from the `MaterialEffect.cs` class.
 
 ### Material Effects
 To add a material effect on an object in the world, make sure the game object and/or its children have renderers. Add a `MaterialController.cs` script to the gameObject. Then add the specific material effect scripts that you want this object to support (e.g. `UV.cs`, `MaterialSwap.cs`). Change the specific parameters as needed on these scripts.
