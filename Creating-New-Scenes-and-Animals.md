@@ -18,7 +18,7 @@ TODO: Fill this out
 
 For more information on the Custom Universal Render Pipelines, read [this](https://github.com/dali-lab/tarsier-v2/wiki/Custom-Universal-Render-Pipelines).
 
-If you want to create a new vision effect, make sure you follow the steps [here](#Creating-New-Vision-Effects). 
+**If you want to create a new vision effect, make sure you follow the steps [here](#Creating-New-Vision-Effects).** 
 
 # Creating a New Animal
 If you need to create a new animal that is not currently supported by the project, here are the steps:
