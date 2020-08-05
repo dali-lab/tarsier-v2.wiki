@@ -30,9 +30,10 @@ In the inspector, you can link what materials a material should swap to given an
 
 ### Colorblind
 TODO: Fill this out
+
 Uses a shader to apply a colorblind effect as a renderer effect. The type of colorblindness can be adjusted. 
 
-**Usage**
+#### Usage
 Add `Colorblindness` on the Animal prefab(s) that has colorblindness. Select the type of colorblindness that the animal has.
 
 ## Skybox Effects
