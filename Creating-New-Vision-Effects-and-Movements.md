@@ -15,6 +15,7 @@ TODO: Add stuff on renderer effects
 
 You may find that you need to implement a new movement. Here is a checklist of things you must do to incorporate your new movement into the system. 
 
+- [ ] Update `AnimalMovement.cs` with any new properties/information you need. Make sure to modify the custom inspector for the script as well.
 - [ ] Update `MovementParameters.cs` with any new properties/information you need.
 - [ ] Make sure your script is under the `Anivision.PlayerInteraction` namespace.
 - [ ] Make sure your script is subscribed to the AnimalManager's `MovementSwitch` event.
