@@ -8,7 +8,7 @@ Create a new scene in Unity. There are a few prefabs that every scene should hav
 - **[Animal Prefabs](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow-and-Architecture#Animal-Prefabs)**: Found under `Asset > Prefabs > Animals`. These are game objects that contain the vision and movement information for an animal. Animal Prefabs should include `AnimalController.cs`, `AnimalVision.cs`, `AnimalMovement.cs`. In the inspector for the `AnimalVision.cs` and `AnimalMovement.cs` scripts on each animal, choose the vision effects and movement that you want to apply for that animal. You should add these prefabs to your scene then drag them into the `AnimalManager.cs` script on the AnimalManager prefab.
 
 ## Vision Effects
-There are three types of vision effects that are applied: renderer effects, material effects, and skybox effects. Renderer effects are applied to the camera and Material Effects are applied to environment objects in the scene. Skybox effects are applied to the skybox material and are controlled by the `SkyboxController.cs` script. An example of a renderer effect is colorblindness. An example of material effects is UV, since the amount of UV emitted is different on a per-object basis. All material effects inherit from the `MaterialEffect.cs` class.
+There are three types of vision effects that are applied: renderer effects, material effects, and skybox effects. Renderer effects are applied to the camera and Material Effects are applied to environment objects in the scene. Skybox effects are applied to the skybox material and are controlled by the `SkyboxController.cs` script. An example of a renderer effect is colorblindness. An example of material effects is UV, since the amount of UV emitted is different on a per-object basis. All material effects inherit from the `MaterialEffect.cs` class. More information on vision effects is [here](https://github.com/dali-lab/tarsier-v2/wiki/Types-of-Vision-Effects).
 
 ### Material Effects
 To add a material effect on an object in the world, make sure the game object and/or its children have renderers. Add a `MaterialController.cs` script to the gameObject. Then add the specific material effect scripts that you want this object to support (e.g. `UV.cs`, `MaterialSwap.cs`). Change the specific parameters as needed on these scripts.
@@ -18,7 +18,7 @@ TODO: Fill this out
 
 For more information on the Custom Universal Render Pipelines, read [this](https://github.com/dali-lab/tarsier-v2/wiki/Custom-Universal-Render-Pipelines).
 
-**If you want to create a new vision effect, make sure you follow the steps [here](#Creating-New-Vision-Effects).** 
+**If you want to create a new vision effect, make sure you follow the steps [here](https://github.com/dali-lab/tarsier-v2/wiki/Creating-New-Vision-Effects-and-Movements).** 
 
 # Creating a New Animal
 If you need to create a new animal that is not currently supported by the project, here are the steps:
