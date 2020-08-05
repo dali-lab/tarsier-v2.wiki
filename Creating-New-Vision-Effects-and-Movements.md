@@ -4,7 +4,7 @@ You may find that you need to implement a new vision effect. Here is a checklist
 
 - [ ] Add your vision effect to the `VisionEffect` enum 
 - [ ] If your vision effect is a Material Effect, make sure your script inherits from `MaterialEffect` and implements the necessary functions
-- [ ] If your vision effect is a Skybox Effect, make sure to modify the `SkyboxController.cs` script accordingly.
+- [ ] If your vision effect is a Skybox Effect, make sure your script inherits from `SkyboxEffect` and implements the necessary functions. Make sure to modify the `SkyboxController.cs` script accordingly.
 - [ ] Make sure the namespace of your script (if you wrote a new one) is `Anivision.Vision`.
 - [ ] Update `AnimalVision.cs` with any new properties/information you need. Make sure to modify the custom inspector for the script as well.
 - [ ] Update `VisionParameters.cs` with any new properties/information you need.
