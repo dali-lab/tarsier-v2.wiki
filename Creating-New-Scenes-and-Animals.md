@@ -8,7 +8,7 @@ Create a new scene in Unity. There are a few prefabs that every scene should hav
 - **[Animal Prefabs](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow-and-Architecture#Animal-Prefabs)**: Found under `Asset > Prefabs > Animals`. These are game objects that contain the vision and movement information for an animal. Animal Prefabs should include `AnimalController.cs`, `AnimalVision.cs`, `AnimalMovement.cs`. In the inspector for the `AnimalVision.cs` and `AnimalMovement.cs` scripts on each animal, choose the vision effects and movement that you want to apply for that animal. You should add these prefabs to your scene then drag them into the `AnimalManager.cs` script on the AnimalManager prefab.
 
 ## Vision Effects
-There are two types of vision effects that are applied: renderer effects and material effects. Renderer effects are applied to the camera and Material Effects are applied to environment objects in the scene. An example of a renderer effect is colorblindness. An example of material effects is UV, since the amount of UV emitted is different on a per-object basis. All material effects inherit from the `MaterialEffect.cs` class.
+There are three types of vision effects that are applied: renderer effects, material effects, and skybox effects. Renderer effects are applied to the camera and Material Effects are applied to environment objects in the scene. Skybox effects are applied to the skybox material and are controlled by the `SkyboxController.cs` script. An example of a renderer effect is colorblindness. An example of material effects is UV, since the amount of UV emitted is different on a per-object basis. All material effects inherit from the `MaterialEffect.cs` class.
 
 ### Material Effects
 To add a material effect on an object in the world, make sure the game object and/or its children have renderers. Add a `MaterialController.cs` script to the gameObject. Then add the specific material effect scripts that you want this object to support (e.g. `UV.cs`, `MaterialSwap.cs`). Change the specific parameters as needed on these scripts.
@@ -31,23 +31,4 @@ If you need to create a new animal that is not currently supported by the projec
 5. Add the game object to the list in the `AnimalManager.cs` script on the AnimalManager prefab through the inspector.
 
 Make sure you drag this new animal game object that you've created to `Assets -> Prefabs -> Animals` so that it will be a prefab that you can easily reuse throughout the project.
-
-# Creating New Vision Effects
-
-You may find that you need to implement a new vision effect. Here is a checklist of things you must do to incorporate your new vision effect into the system. 
-
-- [ ] Add your vision effect to the `VisionEffect` enum 
-- [ ] If your vision effect is a Material Effect, make sure your script inherits from `MaterialEffect` and implements the necessary functions
-- [ ] Make sure the namespace of your script (if you wrote a new one) is `Anivision.Vision`.
-- [ ] Update `VisionParameters.cs` with any new properties/information you need.
-
-TODO: Add stuff on renderer effects
-
-# Creating New Movements
-
-You may find that you need to implement a new movement. Here is a checklist of things you must do to incorporate your new movement into the system. 
-
-- [ ] Update `MovementParameters.cs` with any new properties/information you need.
-- [ ] Make sure your script is under the `Anivision.PlayerInteraction` namespace.
-- [ ] Make sure your script is subscribed to the AnimalManager's `MovementSwitch` event.
 
