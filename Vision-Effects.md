@@ -17,7 +17,9 @@ The UV false color effect is a per-object effect. It takes the original color of
 * `Shader Base Texture`: the shader property name of the texture that you want to be modified. May not apply if your material does not use a texture.
 
 #### Usage
-Add `UV` to vision effects of the `AnimalVision.cs` scripts on the Animal prefab(s) that you want the UV effect for. On the object that you want to apply the UV effect, make sure you have attached a `MaterialController.cs` script. Then, attach a `UV.cs` script and adjust the parameters. If you wish to have specific parameters for a child object, attach a `UV.cs` script on the child object. These parameters will be used for the child object in place of the parameters set on the parent.
+1. Add `UV` to vision effects of the `AnimalVision.cs` scripts on the Animal prefab(s) that you want the UV effect for. 
+2. On the object that you want to apply the UV effect, make sure you have attached a `MaterialController.cs` script. 
+3. Attach a `UV.cs` script and adjust the parameters. If you wish to have specific parameters for a child object, attach a `UV.cs` script on the child object. These parameters will be used for the child object in place of the parameters set on the parent.
 
 ### Material Swap
 In the inspector, you can link what materials a material should swap to given an animal. `MaterialSwap.cs` will go through the game object recursively to find any instances of a material and swap it for the appropriate material given an animal type. If the material is not listed in the inspector, it will switch back to the original material.
@@ -28,7 +30,8 @@ In the inspector, you can link what materials a material should swap to given an
   * `MaterialsToSwap`: A list of `MaterialAnimal` objects containing the materials that should be swapped in place of the original material when a certain animal is switched to.
 
 #### Usage
- Add `MaterialSwap` to vision effects of the `AnimalVision.cs` scripts on the Animal prefab(s) that you want the material swap effect applied for. On the object that you want to apply the MaterialSwap effect, make sure you have attached a `MaterialController.cs` script. Then, attach a `MaterialSwap.cs` script and link the materials and animals.
+1. Add `MaterialSwap` to vision effects of the `AnimalVision.cs` scripts on the Animal prefab(s) that you want the material swap effect applied for. 
+2. On the object that you want to apply the MaterialSwap effect, make sure you have attached a `MaterialController.cs` script. Then, attach a `MaterialSwap.cs` script and link the materials and animals.
 
 ## Renderer Effects
 
@@ -42,16 +45,12 @@ Add `Colorblindness` on the Animal prefab(s) that has colorblindness. Select the
 
 ## Skybox Effects
 
-### Material Swap
+### Skybox Swap
 Swaps the skybox material for another material given a certain animal.
 
 #### Usage
-Under the `Skybox` section of the `AnimalVision.cs` script, add `MaterialSwap` to the list of effects. Then choose the material you want to be swapped in when that particular animal is switched in.
-
-### UV
-Changes the skybox material to have UV false color. 
-
-#### Usage
-Under the `Skybox` section of the `AnimalVision.cs` script, add `UV` to the list of effects. Then select the amount of UV the skybox has, as well as the `Shader Base Color` (the shader property name of the color that you want to be modified) and `Shader Base Texture` (the shader property name of the texture that you want to be modified. May not apply if your material does not use a texture.)
+1. Add `SkyboxSwap` to vision effects of the `AnimalVision.cs` scripts on the Animal prefab(s) that you want the material swap effect applied for.
+2. Make sure you have the `SkyboxManager` prefab in your scene.
+3. Add the `SkyboxSwap.cs` script to the `SkyboxManager` prefab. Link the animals and skybox materials you want swapped through the inspector.
 
 
