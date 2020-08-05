@@ -1,6 +1,8 @@
 # Vision Effects
 
-There are three types of vision effects that are applied: renderer effects, material effects, and skybox effects. Renderer effects are applied to the camera and Material Effects are applied to environment objects in the scene. Skybox effects are applied to the skybox material and are controlled by the `SkyboxController.cs` script. An example of a renderer effect is colorblindness. An example of material effects is UV, since the amount of UV emitted is different on a per-object basis. All material effects inherit from the MaterialEffect.cs class. If there are several of the same type of effects, they are applied in the order set in inspector list of effects on the `AnimalVision.cs` script.
+There are three types of vision effects: renderer effects, material effects, and skybox effects. Renderer effects are applied to the camera and Material Effects are applied to environment objects in the scene. Skybox effects are applied to the skybox material and are controlled by the `SkyboxController.cs` script. An example of a renderer effect is colorblindness. An example of material effects is UV, since the amount of UV emitted is different on a per-object basis. All material effects inherit from the MaterialEffect.cs class. If there are several of the same type of effects, they are applied in the order set in inspector list of effects on the `AnimalVision.cs` script. 
+
+Checklist for creating new vision effects can be found [here](https://github.com/dali-lab/tarsier-v2/wiki/Creating-New-Vision-Effects-and-Movements).
 
 ## Material Effects
 
