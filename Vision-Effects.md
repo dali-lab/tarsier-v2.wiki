@@ -1,6 +1,6 @@
 # Vision Effects
 
-There are three types of vision effects: renderer effects, material effects, and skybox effects. However, they all live under the same enum: `VisionEffects`. The difference between them is the type of controller that controls the effects. Renderer effects are applied to the camera. Material Effects are applied to environment objects in the scene and controlled by the `MaterialController.cs` script on the object. Skybox effects are applied to the skybox material and are controlled by the `SkyboxController.cs` script. An example of a renderer effect is colorblindness. An example of material effects is UV, since the amount of UV emitted is different on a per-object basis. All material effects inherit from the MaterialEffect.cs class. If there are several of the same type of effects, they are applied in the order set in inspector list of effects on the `AnimalVision.cs` script. 
+There are three types of vision effects: renderer effects, material effects, and skybox effects. However, they all live under the same enum: `VisionEffects`. The difference between them is the type of controller that controls the effects. Renderer effects are applied to the camera. Material Effects are applied to environment objects in the scene and controlled by the `MaterialController.cs` script on the object. All Material Effects scripts inherit from `MaterialEffect.cs`. Skybox effects are applied to the skybox material and are controlled by the `SkyboxController.cs` script. All Material Effects scripts inherit from `SkyboxEffect.cs`. An example of a renderer effect is colorblindness. An example of material effects is UV, since the amount of UV emitted is different on a per-object basis. All material effects inherit from the MaterialEffect.cs class. If there are several of the same type of effects, they are applied in the order set in inspector list of effects on the `AnimalVision.cs` script. 
 
 Checklist for creating new vision effects can be found [here](https://github.com/dali-lab/tarsier-v2/wiki/Creating-New-Vision-Effects-and-Movements).
 
@@ -49,7 +49,6 @@ Add `Colorblindness` on the Animal prefab(s) that has colorblindness. Select the
 Swaps the skybox material for another material given a certain animal.
 
 #### Usage
-1. Add `SkyboxSwap` to vision effects of the `AnimalVision.cs` scripts on the Animal prefab(s) that you want the material swap effect applied for.
 2. Make sure you have the `SkyboxManager` prefab in your scene.
 3. Add the `SkyboxSwap.cs` script to the `SkyboxManager` prefab. Link the animals and skybox materials you want swapped through the inspector.
 
