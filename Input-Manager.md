@@ -6,9 +6,17 @@ To start using the Input Manager to detect input on the Touch Controllers, there
 
 Before you can start using the input manager, you must:
 1. Drag the `InputManager` prefab into your scene.
-2. In the script that you want to access in the input manager script, save a reference to `InputManager.Instance`.
+2. In the script that you want to access in the input manager script, save a reference to `InputManager.Instance`. Example:
+```
+InputManager instance;
 
-**Example Scene**: In `Assets -> Scenes` you can find the `Input` scene, which demos how to use the Input Manager.
+instance = InputManager.Instance
+
+//Start using the InputManager's methods like so:
+instance.AttachInputHandler(MyMethodName, InputState.ON_PRESS, Button.A);
+```
+
+**Example Scene**: In `Assets > Scenes` you can find the `Input` scene, which demos how to use the Input Manager.
 
 ## Attaching Callbacks
 To attach callback functions that will be called whenever a specific input is detected, you will need to use the `AttachInputHandler` function of `InputManager.cs`. However, depending on the type of input you want to detect, you will want to call the function with a different signature. The `AttachInputHandler` often uses defined enums in `InputManager.cs`, and you can find more information about the InputManager enums [here](#Enums).
