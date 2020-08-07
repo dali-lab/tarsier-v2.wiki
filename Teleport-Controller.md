@@ -1,5 +1,5 @@
-# Using the Teleport script  
-The `Teleport` script allows users to teleport around a scene.  
+# Using the TeleportController script  
+The `TeleportController` script allows users to teleport around a scene.  
 To use it, add an instance of the script to any object in the scene.  
 In the `Camera Rig` parameter, drag your `OVRCameraRig`. This is the object that will be moved whenever a teleport occurs.  
 In the `Ray Origin` field, put the object that you wish to be the source of the teleport ray. In virtually all cases, this will be either the `RightHandAnchor` or `LeftHandAnchor` under the `OVRCameraRig`'s `TrackingSpace`.  
