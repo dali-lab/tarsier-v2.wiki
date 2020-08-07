@@ -21,6 +21,8 @@ The Animal Manager prefab keeps track of all of the animals and their specific v
 
 `AnimalManager.cs` has a function `SwitchAnimal` that takes in an `Animal` enum as a parameter and an optional boolean `setAsNewAnimal` (which is by default true). `setAsNewAnimal`, if true, sets the animal passed in as the new animal that is being explored, so that on button press, it will switch automatically between that animal and human. The `SwitchAnimal` function can be called by another script whenever the animal needs to be switched. When it is called, `SwitchAnimal` searches through its list of animals then invokes the `VisionSwitch`, `MovementSwitch`, and `AnimalSwitch` events, passing in the appropriate `VisionParameters`, `MovementParameters`, and `Animal` parameters respectively.
 
+`VisionParameters` and `MovementParameters` are both classes. `VisionParameters.cs` can be found under `Assets > Scripts > Vision` and `MovementParameters.cs` can be found under `Assets > Scripts > PlayerInteraction`.
+
 #### Main Scripts
 * `AnimalManager.cs`
 
