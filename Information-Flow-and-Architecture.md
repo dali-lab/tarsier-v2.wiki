@@ -35,7 +35,7 @@ Add the `AnimalController.cs` script onto a game object. The required `AnimalVis
 Then, drag in all of your animal prefabs into the Animal Controllers list of the `AnimalManager.cs` script.
 
 ## World Objects
-Sometimes, the vision effects you wish to apply should differ per object (e.g. UV is a per-object effect because the amount of UV light emitted is dependent on the object). These effects are [material effects](https://github.com/dali-lab/tarsier-v2/wiki/Creating-a-New-Scene/#material-effects). To use material effects, you need a `MaterialController.cs` on every object whose material you wish to change on animal switch.
+Sometimes, the vision effects you wish to apply should differ per object (e.g. UV is a per-object effect because the amount of UV light emitted is dependent on the object). These effects are [material effects](https://github.com/dali-lab/tarsier-v2/wiki/Vision-Effects#material-effects). To use material effects, you need a `MaterialController.cs` on every object whose material you wish to change on animal switch.
 
 #### Main Scripts
 * `MaterialController.cs`
