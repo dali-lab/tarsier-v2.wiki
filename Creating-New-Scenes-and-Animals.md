@@ -27,7 +27,7 @@ If you need to create a new animal that is not currently supported by the projec
 2. Create an empty game object.
 3. Add `AnimalController.cs` to the game object. The required `AnimalVision.cs` and `AnimalMovement.cs` scripts should be added automatically.
 4. Through the inspector, change the animal on `AnimalController.cs` to your new animal.
-4. Adjust the parameters on the `AnimalVision.cs` and `AnimalMovement.cs` scripts. If you find that you need to create a new vision effect, read [this](#Creating-New-Vision-Effects). If you find that you need to create a new movement type, read [this](#Creating-New-Movements).
+4. Adjust the parameters on the `AnimalVision.cs` and `AnimalMovement.cs` scripts. If you find that you need to create a new vision effect or movement, read [this](https://github.com/dali-lab/tarsier-v2/wiki/Creating-New-Vision-Effects-and-Movements).
 5. Add the game object to the list in the `AnimalManager.cs` script on the AnimalManager prefab through the inspector.
 
 Make sure you drag this new animal game object that you've created to `Assets -> Prefabs -> Animals` so that it will be a prefab that you can easily reuse throughout the project.
