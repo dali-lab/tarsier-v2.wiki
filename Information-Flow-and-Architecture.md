@@ -13,7 +13,13 @@ The primary components involved in the animal switch system are:
 
 ## Animal Manager
 
-The Animal Manager prefab keeps track of all of the animals and their specific vision and movement parameters. The prefab has the `AnimalManager.cs` script on it. The script exposes two events: `VisionSwitch` and `MovementSwitch` that other scripts can subscribe to. `AnimalManager.cs` has a function `SwitchAnimal` that takes in an `Animal` enum as a parameter. This function can be called by another script whenever the animal needs to be switched. When it is called, `SwitchAnimal` searches through its list of animals then invokes the `VisionSwitch` and `MovementSwitch` events, passing in the appropriate `VisionParameters` and `MovementParameters` respectively.
+The Animal Manager prefab keeps track of all of the animals and their specific vision and movement parameters. The prefab has the `AnimalManager.cs` script on it. The script exposes three events: `VisionSwitch`, `MovementSwitch`, and `AnimalSwitch` that other scripts can subscribe to:
+
+  * `VisionSwitch`: any function that takes in a `VisionParameters` object can be subscribed to this
+  * `MovementSwitch`: any function that takes in a `MovementParameters` object can be subscribed to this
+  * `AnimalSwitch`: any function that takes in a `Animal` enum can be subscribed to this
+
+`AnimalManager.cs` has a function `SwitchAnimal` that takes in an `Animal` enum as a parameter and an optional boolean `setAsNewAnimal` (which is by default true). `setAsNewAnimal`, if true, sets the animal passed in as the new animal that is being explored, so that on button press, it will switch automatically between that animal and human. The `SwitchAnimal` function can be called by another script whenever the animal needs to be switched. When it is called, `SwitchAnimal` searches through its list of animals then invokes the `VisionSwitch`, `MovementSwitch`, and `AnimalSwitch` events, passing in the appropriate `VisionParameters`, `MovementParameters`, and `Animal` parameters respectively.
 
 #### Main Scripts
 * `AnimalManager.cs`
@@ -67,12 +73,16 @@ TODO: fill this out
 * `AnimalManager.cs`: Manages animal switching and notifying other scripts of animal switching
 * `AnimalController.cs`: Per-animal controller. Synthesizes information from an animal's `AnimalVision.cs` and `AnimalMovement.cs` scripts so that the Animal Manager can access this information more easily.
 * `MaterialController.cs`: In charge of applying material changes to objects when animal has been switched
+* `SoundController.cs`: In charge of switching sound settings on the assigned audio source
+* `LightController.cs`: In charge of switching light settings on the assigned light source
 
 ## Base/Information Classes:
 * `MaterialEffect.cs`: Inherited by all vision effects that affect a renderer's materials.
+* `SkyboxEffect.cs`: Inherited by all vision effects that affect a skybox's materials.
 * `VisionParameters.cs`: class that holds all of an animal's vision information so that scripts can access that information on animal switch.
 * `MovementParameters.cs`: class that holds all of an animal's vision information so that scripts can access that information on animal switch.
 
 ## Vision Effects:
 * `UV.cs`: A material effect. Inherits from `MaterialEffect.cs`. Applies UV false color to a renderer's materials by getting rid of a material's red channel, switching the green channel to the material's red channel, the blue channel to the green channel, and applying a UV amount to the blue channel.
 * `MaterialSwap.cs`: A material effect. Inherits from `MaterialEffect.cs`. Swaps out materials for the appropriate one based on animal type.
+* `SkyboxSwap.cs`: A skybox effect. Inherits from `SkyboxEffec.cs`. Swaps out skybox materials. 
