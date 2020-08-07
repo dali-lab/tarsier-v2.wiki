@@ -2,7 +2,7 @@
 
 You may find that you need to implement a new vision effect. Here is a checklist of things you must do to incorporate your new vision effect into the system. For more information on vision effects, read [this](https://github.com/dali-lab/tarsier-v2/wiki/Types-of-Vision-Effects).
 
-- [ ] Add your vision effect to the `VisionEffect` enum 
+- [ ] Add your vision effect to the `VisionEffect` enum. This is found under `Assets > Scripts > Core > AnimalEnums.cs`
 - [ ] If your vision effect is a Material Effect, make sure your script inherits from `MaterialEffect` and implements the necessary functions
 - [ ] If your vision effect is a Skybox Effect, make sure your script inherits from `SkyboxEffect` and implements the necessary functions. Make sure to modify the `SkyboxController.cs` script accordingly.
 - [ ] Make sure the namespace of your script (if you wrote a new one) is `Anivision.Vision`.
