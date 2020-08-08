@@ -1,6 +1,6 @@
 # Creating New Vision Effects
 
-You may find that you need to implement a new vision effect. Here is a checklist of things you must do to incorporate your new vision effect into the system. For more information on vision effects, read [this](https://github.com/dali-lab/tarsier-v2/wiki/Types-of-Vision-Effects).
+You may find that you need to implement a new vision effect. Here is a checklist of things you must do to incorporate your new vision effect into the system. For more information on vision effects, read [this](https://github.com/dali-lab/tarsier-v2/wiki/Vision-Effects).
 
 - [ ] Add your vision effect to the `VisionEffect` enum. This is found under `Assets > Scripts > Core > AnimalEnums.cs`
 - [ ] If your vision effect is a Material Effect, make sure your script inherits from `MaterialEffect` and implements the necessary functions
