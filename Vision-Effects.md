@@ -54,11 +54,14 @@ Blits are the core functionality of renderer effects. In essence, a blit is when
 11. `Texture ID` is irrelevant for basic blit effects.
 
 ### Colorblind
-
-Uses a shader to apply a colorblind effect as a renderer effect. The type of colorblindness can be adjusted. 
+Uses a material with the `Anivision/Colorblind` shader to apply a colorblind effect as a renderer effect. The type of colorblindness can be adjusted. 
 
 #### Usage
-Add `Colorblindness` on the Animal prefab(s) that has colorblindness. Select the type of colorblindness that the animal has.
+1. Add `Colorblindness` on the Animal prefab(s) that has colorblindness. Select the type of colorblindness that the animal has. (If you select `Custom` as the type, enter a custom color shift matrix).  
+1. Make sure you have the `RendererManager` prefab in your scene.  
+2. Keep the `Renderer Controller` component, but delete any other effect componenents you don't wish to use.  
+3. Add the `ColorblindEffect.cs` script as a component to the `RendererManager`.  
+4. Set `Colorblind Material` to any material using the `Anivision/Colorblind` shader.  
 
 ## Skybox Effects
 
