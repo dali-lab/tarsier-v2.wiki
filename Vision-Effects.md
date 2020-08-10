@@ -1,6 +1,7 @@
 # Vision Effects
 
-There are three types of vision effects: renderer effects, material effects, and skybox effects. However, they all live under the same enum: `VisionEffects`. The difference between them is the type of controller that controls the effects. Renderer effects are applied to the camera. Material Effects are applied to environment objects in the scene and controlled by the `MaterialController.cs` script on the object. All Material Effects scripts inherit from `MaterialEffect.cs`. Skybox effects are applied to the skybox material and are controlled by the `SkyboxController.cs` script. All Material Effects scripts inherit from `SkyboxEffect.cs`. An example of a renderer effect is colorblindness. An example of material effects is UV, since the amount of UV emitted is different on a per-object basis. All material effects inherit from the MaterialEffect.cs class. If there are several of the same type of effects, they are applied in the order set in inspector list of effects on the `AnimalVision.cs` script. 
+There are three types of vision effects: renderer effects, material effects, and skybox effects. However, they all live under the same enum: `VisionEffects`. The difference between them is the type of controller that controls the effects. Renderer effects are applied to the camera. Material Effects are applied to environment objects in the scene and controlled by the `MaterialController.cs` script on the object. All Material Effects scripts inherit from `MaterialEffect.cs`. An example of material effects is UV, since the amount of UV emitted is different on a per-object basis. Skybox effects are applied to the skybox material and are controlled by the `SkyboxController.cs` script. All Skybox Effects scripts inherit from `SkyboxEffect.cs`. Similarly, Renderer effects are controlled by `RendererController.cs`, and inherit from `RendererEffect.cs`. An example of a renderer effect is colorblindness, as it effects the entire rendered screen.  
+If there are several of the same type of effects, they are applied in the order set in inspector list of effects on the `AnimalVision.cs` script. 
 
 Checklist for creating new vision effects can be found [here](https://github.com/dali-lab/tarsier-v2/wiki/Creating-New-Vision-Effects-and-Movements).
 
@@ -35,8 +36,24 @@ In the inspector, you can link what materials a material should swap to given an
 
 ## Renderer Effects
 
+### Generic Blit Effect
+Blits are the core functionality of renderer effects. In essence, a blit is when an image is copied into a new location while an effect is applied to it. Blits allow one to apply effects to an image. In our case, we use blits to modify the result of a camera's output.
+`BlitEffect.cs` is a script that allows for the easy creation of a blit renderer effect without writing a new script.
+
+#### Usage
+1. Make sure you have the `RendererManager` prefab in your scene.  
+2. Keep the `Renderer Controller` component, but delete any other effect componenents you don't wish to use.  
+3. Add the `BlitEffect.cs` script as a component to the `RendererManager`.  
+4. In the `Effect` dropdown, select the effect name you want this blit effect to be associated with.  
+5. Under `Effect Name`, input a name for this effect (this step is optional, but helps with clarity).  
+6. Open the `Settings` dropdown. This is where the main blit settings are.  
+7. `Event` determines when the blit effect is applied. For most effects, `After Rendering Transparents` is a safe bet. This will allow your effect to be applied everything in the scene, including the skybox.  
+8. `Blit Material` is the most important setting. Set it to any material using an Image Effect Shader. During rendering, the camera's output will be passed to the shader as the Main Texture (_MainTex).  
+9. `Blit Material Pass` is irrelevant for basic blit effects. Set it to 0.
+10. Keep `Destination` set to color.
+11. `Texture ID` is irrelevant for basic blit effects.
+
 ### Colorblind
-TODO: Fill this out
 
 Uses a shader to apply a colorblind effect as a renderer effect. The type of colorblindness can be adjusted. 
 
@@ -49,7 +66,7 @@ Add `Colorblindness` on the Animal prefab(s) that has colorblindness. Select the
 Swaps the skybox material for another material given a certain animal.
 
 #### Usage
-2. Make sure you have the `SkyboxManager` prefab in your scene.
-3. Add the `SkyboxSwap.cs` script to the `SkyboxManager` prefab. Link the animals and skybox materials you want swapped through the inspector.
+1. Make sure you have the `SkyboxManager` prefab in your scene.
+2. Add the `SkyboxSwap.cs` script to the `SkyboxManager` prefab. Link the animals and skybox materials you want swapped through the inspector.
 
 
