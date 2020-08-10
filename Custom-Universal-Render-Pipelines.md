@@ -38,7 +38,7 @@ Select your forward renderer and view it in the inspector.
 Click `Add Renderer Features` and select `Blit`.  
 A new Renderer Feature should appear at the bottom of the inspector. Name it however you want.  
 Open the `Settings` dropdown.  
-Set `Event` to whatever you prefer (most vision effects work best if the blit pass is performed on `After Rendering Skybox`).  
+Set `Event` to whatever you prefer (most vision effects work best if the blit pass is performed on `After Rendering Transparents`).  
 In the `Blit Material` field, drag in a material that uses an image effect shader. This material will be passed the camera's output as its _MainTexture, and the material's output will replace the camera's. (Look into Blits for more details).  
 Set `Blit Material Pass Index` to 0. (This is not very important, but is the way the example Unity scene is set up).  
 If everything is set up correctly, you should see the effects of your Blit pass rendered.  
