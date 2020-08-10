@@ -11,10 +11,10 @@ For the teleport ray to appear visually, it must be represented by a `Line Rende
 Set `Valid Color` to the color you want the teleport ray to become when intersecting a valid surface.  
 Set `Invalid Color to the color you want the teleport ray to become when intersecting an invalid surface.  
 ## Line Renderer Settings
-Generally, you should reduce the line's width to somewhere around `.01` to `.05`.  
+Generally, you should reduce the line's width to somewhere around `.1'. 
 Also, ensure that `Element 0` under `Materials` is set to `Default-Line`. (a default Unity material).  
-# Using the Teleporter Prefab  
-The `Teleporter` prefab already has most of the correct settings, and is therefore simpler to use.  
+# Using the Teleport Prefab  
+The `Teleport` prefab already has most of the correct settings, and is therefore simpler to use.  
 Drag an instance of the prefab into the scene.  
 Make sure to set the `Camera Rig` and `Ray Origin` properties properly, as mentioned above.  
-Additionally, you may want to modify the `Valid Raycast Layers`, `Valid Teleport Layers`, and `Teleport Range` to tailor the `Teleporter` to the scene.  
+Additionally, you may want to modify the `Valid Raycast Layers`, `Valid Teleport Layers`, and `Teleport Range` to tailor the `Teleport` to the scene.  
