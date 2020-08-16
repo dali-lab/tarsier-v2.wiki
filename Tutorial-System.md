@@ -1,5 +1,5 @@
 # Setting up a new tutorial system
-1. First ensure that there is a `Dashboard Controller` in the scene. If not, find the `Dashboard Controller` prefab under `Assets->Prefabs->Dashboard->Dashboard Controller` and drag it into the scene under the `LeftControllerAnchor`.
+1. First ensure that there is a `Dashboard Controller` in the scene. If not, find the `Dashboard Controller` prefab under `Assets -> Prefabs -> Dashboard -> Dashboard Controller` and drag it into the scene under the `LeftControllerAnchor`.
 2. Drag a `Tutorial Controller` prefab into the scene. This prefab is found under `Assets->Prefabs->Dashboard->Tutorial Controller`.
 
 # Tutorial Step
