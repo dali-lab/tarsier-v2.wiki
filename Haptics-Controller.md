@@ -1,4 +1,4 @@
-# Haptics
+# Haptics Controller
 The haptics controller is for triggering controller haptics. It leverages OVR's controller haptics, but includes a parameter for haptic duration.
 
 ## Setting up the haptics controller
