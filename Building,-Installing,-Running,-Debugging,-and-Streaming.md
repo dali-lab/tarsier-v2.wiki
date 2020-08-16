@@ -16,3 +16,15 @@
 ### Debugging
 * You can run `adb logcat -s VrApi` on your computer while the Quest is connected to the computer to get information like FPS, etc. 
 * Follow this link: https://developer.oculus.com/documentation/unity/unity-sf-debugui/ to use the debug UI that Oculus provides
+
+### Streaming
+* Follow [this link](https://www.reddit.com/r/OculusQuest/comments/bviayz/streaming_beat_saberand_everything_else_on_quest/) to download stream the Quest to your computer.
+* Use `scrcpy -b 25M --crop 1440:1540:60:60` to crop the video steam to only one eye.
+* If you get an error that looks like this
+    ```
+    INFO: scrcpy 1.14 <https://github.com/Genymobile/scrcpy>
+    adb: error: failed to get feature set: more than one device/emulator
+    ERROR: "adb push" returned with value 1
+    Press any key to continue...
+    ```
+    Run `adb kill-server` then `scrcpy -b 25M --crop 1440:1540:60:60` (however you are cropping the video feed) again.
