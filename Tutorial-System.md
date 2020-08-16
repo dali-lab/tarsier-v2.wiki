@@ -1,12 +1,10 @@
-# The Tutorial System
-
-## Setting up a new tutorial system
+# Setting up a new tutorial system
 1. First ensure that there is a `Dashboard Controller` in the scene. If not, find the `Dashboard Controller` prefab under `Assets->Prefabs->Dashboard->Dashboard Controller` and drag it into the scene under the `LeftControllerAnchor`.
 2. Drag a `Tutorial Controller` prefab into the scene. This prefab is found under `Assets->Prefabs->Dashboard->Tutorial Controller`.
 
-## Tutorial Step
+# Tutorial Step
 The `TutorialStep.cs` script is the base class for all the steps of a tutorial. 
-### Deriving from TutorialStep
+## Deriving from TutorialStep
 Create a separate script for each step of your tutorial (switch vision, grab, teleport, etc.) All your tutorial scripts should derive from `TutorialStep` and not from `Monobehavior`. 
    ```
    public class LobbyPress : TutorialStep
@@ -16,7 +14,7 @@ By deriving from `TutorialStep`, your script will have a few parameters already 
 * **Allow Active False:** If this is checked, the gameobject that your tutorial step script is attached to will be turned off when the player is not on this step.
 
 
-### Setup and Cleanup
+## Setup and Cleanup
 In your tutorial script, you must implement:
 
 **Setup**
@@ -31,11 +29,11 @@ This is where this particular step's relevant gameobjects are turned on, listene
    ```
 This is where the relevant gameobjects are turned off, listeners detached, etc. This function is called when this particular step is deactivated.
 
-### OnDone
+## OnDone
 `OnDone.Invoke();` needs to be called when the player has completed this step in the tutorial so that the `TutorialController` script knows to move on to the next step.
 
 
-## Tutorial Controller
+# Tutorial Controller
 The tutorial controller prafab is an empty gameobject that contains `TutorialController.cs`. This script works in conjunction with `TutorialDashboard.cs` which is attached to the `Tutorial Dashboard` object parented under the `Dashboard Controller`.
 
 The `TutorialController.cs` script takes in multiple parameters:
