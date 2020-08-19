@@ -14,7 +14,8 @@
 3. Click your build. This will run it.
 
 ### Debugging
-* You can run `adb logcat -s VrApi` on your computer while the Quest is connected to the computer to get information like FPS, etc. 
+* You can run `adb logcat -s VrApi` on your computer while the Quest is connected to the computer to get information like FPS, etc.
+* Run `adb logcat -s Unity ActivityManager PackageManager dalvikvm DEBUG > out.txt` to output Unity logs to a file called `out.txt`. 
 * Follow this link: https://developer.oculus.com/documentation/unity/unity-sf-debugui/ to use the debug UI that Oculus provides
 
 ### Streaming
