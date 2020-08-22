@@ -24,6 +24,14 @@
 
 * **Solution**: Find the render pipeline asset in your files (locate it via `project settings --> graphics --> click on the asset in the scriptable render pipeline settings box`). Open it in the inspector, open the shadows dropdown, and increase the number for distance.
 
+### There are things become invisible when they come close to the camera
+
+* **Problem**: Things cut off or become invisible when they come close to my camera, especially after scaling the OVRCameraRig down, like this:
+
+![](https://imgur.com/a/CxswhOl)
+
+* **Solution**: Adjust the near clipping plane on the centerEyeAnchor camera to be smaller.
+
 ### Player Settings or Project Settings don't work
 * **Problem**: Unity crashes when I try to open Player Settings or Project Settings
 
