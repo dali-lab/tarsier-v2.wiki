@@ -28,7 +28,7 @@
 
 * **Problem**: Things cut off or become invisible when they come close to my camera, especially after scaling the OVRCameraRig down, like this:
 
-![](https://imgur.com/a/CxswhOl)
+    ![](https://media.giphy.com/media/RJhq918bZ6g7z89zYK/giphy.gif)
 
 * **Solution**: Adjust the near clipping plane on the centerEyeAnchor camera to be smaller.
 
