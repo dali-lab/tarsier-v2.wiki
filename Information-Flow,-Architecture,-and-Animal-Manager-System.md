@@ -1,6 +1,6 @@
 # Information Flow
 
-![Imgur](https://i.imgur.com/ZEWI1wz.png)
+![Imgur](https://i.imgur.com/DSc52wp.png)
 
 [Link to Flow Chart in Figma](https://www.figma.com/file/RQXoJ7DzNuxUVa5v7UGdB6/Anivision-20X?node-id=342%3A4)
 
@@ -85,7 +85,7 @@ Attach the script on the relevant component. For example, attach `SoundControlle
 
 # Architecture
 
-![Script Summaries](https://i.imgur.com/Oc8Iv4R.png)
+![Script Summaries](https://i.imgur.com/AdKsYXC.png)
 
 [Link to Diagram in Figma](https://www.figma.com/file/RQXoJ7DzNuxUVa5v7UGdB6/Anivision-20X?node-id=423%3A55)
 
