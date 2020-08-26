@@ -1,7 +1,10 @@
 Currently, the movement does not change with vision switch. Therefore, you must consider what the main movement of the native animal is, then add the relevant movement prefabs to the scene to allow for that movement.
 
 # Movement Prefabs
-These are prefabs that control a specific type of player movement, like teleport or fly. Each movement prefab has its own script depending on the type of movement (e.g. the Teleport prefab should have the `TeleportController.cs` script)
+These are prefabs that control a specific type of player movement, like teleport or fly. Each movement prefab has its own script depending on the type of movement (e.g. the Teleport prefab should have the `TeleportController.cs` script). Currently we have the following movement prefabs:
+
+* [Teleport](#Teleport)
+* [Fly](#Fly)
 
 ## Usage
 Add the movement prefabs you want your scene to support.
