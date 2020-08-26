@@ -5,25 +5,23 @@
 ## Components
 
 The primary components involved in the animal switch system are:
-* [AnimalManager prefab](#Animal-Manager)
+* [Animal Manager prefab](#Animal-Manager)
 * [Animal Prefabs](#Animal-Prefabs)
 * [World Objects](#World-Objects)
 * [Skybox Manager Prefab](#Skybox-Manager)
-* [Movement Prefabs](#Movement-Prefabs)
-* [Renderer Manager](#Renderer-Manager)
+* [Renderer Manager Prefab](#Renderer-Manager)
 * [Environment Controllers](#Environment-Controllers)
 
 ## Animal Manager
 
-The Animal Manager prefab keeps track of all of the animals and their specific vision and movement parameters. The prefab has the `AnimalManager.cs` script on it. The script exposes three events: `VisionSwitch`, `MovementSwitch`, and `AnimalSwitch` that other scripts can subscribe to:
+The Animal Manager prefab keeps track of all of the animals and their specific vision and movement parameters. The prefab has the `AnimalManager.cs` script on it. The script exposes two events: `VisionSwitch` and `AnimalSwitch` that other scripts can subscribe to:
 
   * `VisionSwitch`: any function that takes in a `VisionParameters` object can be subscribed to this
-  * `MovementSwitch`: any function that takes in a `MovementParameters` object can be subscribed to this
   * `AnimalSwitch`: any function that takes in a `Animal` enum can be subscribed to this
 
-`AnimalManager.cs` has a function `SwitchAnimal` that takes in an `Animal` enum as a parameter and an optional boolean `setAsNewAnimal` (which is by default true). `setAsNewAnimal`, if true, sets the animal passed in as the new animal that is being explored, so that on button press, it will switch automatically between that animal and human. The `SwitchAnimal` function can be called by another script whenever the animal needs to be switched. When it is called, `SwitchAnimal` searches through its list of animals then invokes the `VisionSwitch`, `MovementSwitch`, and `AnimalSwitch` events, passing in the appropriate `VisionParameters`, `MovementParameters`, and `Animal` parameters respectively.
+`AnimalManager.cs` has a function `SwitchAnimal` that takes in an `Animal` enum as a parameter and an optional boolean `setAsNewAnimal` (which is by default true). `setAsNewAnimal`, if true, sets the animal passed in as the new animal that is being explored, so that on button press, it will switch automatically between that animal and human. The `SwitchAnimal` function can be called by another script whenever the animal needs to be switched. When it is called, `SwitchAnimal` searches through its list of animals then invokes the `VisionSwitch` and `AnimalSwitch` events, passing in the appropriate `VisionParameters` and `Animal` parameters respectively.
 
-`VisionParameters` and `MovementParameters` are both classes containing vision parameters/information and movement parameters/information, respectively. `VisionParameters.cs` can be found under `Assets > Scripts > Vision` and `MovementParameters.cs` can be found under `Assets > Scripts > PlayerInteraction`.
+`VisionParameters` is a class containing vision parameters/information and movement parameters/information, respectively. `VisionParameters.cs` can be found under `Assets > Scripts > Vision`.
 
 ### Main Scripts
 * `AnimalManager.cs`
@@ -37,10 +35,9 @@ These are per-animal prefabs that contain the vision and movement information fo
 ### Main Scripts
 * `AnimalController.cs`
 * `AnimalVision.cs`
-* `AnimalMovement.cs`
 
 ### Usage
-Add the `AnimalController.cs` script onto a game object. The required `AnimalVision.cs` and `AnimalMovement.cs` scripts will be added automatically. Set the parameters on the `AnimalVision.cs` and `AnimalMovement.cs` scripts that are appropriate for that animal. Don't forget to set the animal type in `AnimalController.cs`.
+Add the `AnimalController.cs` script onto a game object. The required `AnimalVision.cs` script will be added automatically. Set the parameters on the `AnimalVision.cs` script that are appropriate for that animal. Don't forget to set the animal type in `AnimalController.cs`.
 
 Then, drag in all of your animal prefabs into the Animal Controllers list of the `AnimalManager.cs` script.
 
@@ -63,22 +60,6 @@ Controls the skybox materials.
 * `SkyboxController.cs`
 * Any skybox effects you wish to apply:
   * `SkyboxSwap.cs`
-
-## Movement Prefabs
-
-These are prefabs that control a specific type of player movement, like teleport or fly. They have a function attached to the the AnimalManager's `MovementSwitch` event so that they will be notified when an animal switches of the specific movement parameters associated with the animal. 
-
-### Main Scripts
-* Each movement prefab has its own script depending on the type of movement (e.g. the Teleport prefab should have the `Teleport.cs` script)
-
-### Usage
-Add the movement prefabs you want your scene to support and adjust the movement parameters on your `AnimalMovement.cs` scripts.
-
-#### Teleport
-The Teleport prefab consists of the `TeleportController.cs` script. On the `Teleport.cs` script, you can adjust which layers the raycast can detect, which layers can be teleported to, the teleport distance, and the button to trigger teleportation. You can also adjust the line renderer colors.
-
-#### Fly
-The Teleport prefab consists of the `FlightController.cs` script. This takes care of moving the headset forward and turning on wind particles and wind sound to simulate flying.
 
 ## Renderer Manager
 TODO: fill this out
@@ -110,7 +91,6 @@ Attach the script on the relevant component. For example, attach `SoundControlle
 * `MaterialEffect.cs`: Inherited by all vision effects that affect a renderer's materials.
 * `SkyboxEffect.cs`: Inherited by all vision effects that affect a skybox's materials.
 * `VisionParameters.cs`: class that holds all of an animal's vision information so that scripts can access that information on animal switch.
-* `MovementParameters.cs`: class that holds all of an animal's vision information so that scripts can access that information on animal switch.
 
 ## Vision Effects:
 * `UV.cs`: A material effect. Inherits from `MaterialEffect.cs`. Applies UV false color to a renderer's materials by getting rid of a material's red channel, switching the green channel to the material's red channel, the blue channel to the green channel, and applying a UV amount to the blue channel.
