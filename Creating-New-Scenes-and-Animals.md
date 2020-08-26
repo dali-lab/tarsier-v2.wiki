@@ -13,7 +13,7 @@ Create a new scene in Unity. There are a few prefabs that every scene should hav
 - **OVRCameraRig**: Found under `Assets > Prefabs > Core`. This is your main VR camera and allows the player to see in VR and also contains the models for the Oculus Touch Controllers. 
 - **[InputManager](https://github.com/dali-lab/tarsier-v2/wiki/Input-Manager)**: Found under `Assets > Prefabs > Core`. This is a wrapper for the OculusSDK that manages inputs. There are is a function that allows you to attach callbacks when certain buttons are pressed/touched. 
 - **[AnimalManager](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow,-Architecture,-and-Animal-Manager-System/#Animal-Manager)**: Found under `Assets > Prefabs > Core`. This is in charge of switching between animal prefabs. You need to drag in the specific animal prefabs that this scene supports
-- **[Animal Prefabs](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow,-Architecture,-and-Animal-Manager-System/#Animal-Prefabs)**: Found under `Assets > Prefabs > Animals`. These are game objects that contain the vision and movement information for an animal. Animal Prefabs should include `AnimalController.cs`, `AnimalVision.cs`, `AnimalMovement.cs`. In the inspector for the `AnimalVision.cs` and `AnimalMovement.cs` scripts on each animal, choose the vision effects and movement that you want to apply for that animal. You should add these prefabs to your scene then drag them into the `AnimalManager.cs` script on the AnimalManager prefab.
+- **[Animal Prefabs](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow,-Architecture,-and-Animal-Manager-System/#Animal-Prefabs)**: Found under `Assets > Prefabs > Animals`. These are game objects that contain the vision and movement information for an animal. Animal Prefabs should include `AnimalController.cs` and `AnimalVision.cs` scripts. In the inspector for the `AnimalVision.cs` script on each animal, choose the vision effects and movement that you want to apply for that animal. You should add these prefabs to your scene then drag them into the `AnimalManager.cs` script on the AnimalManager prefab.
 
 ### Other Prefabs To Consider
 - **[SkyboxManager](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow,-Architecture,-and-Animal-Manager-System/#Skybox-Manager)**: If your skybox material needs to change when your animal changes, you need to have the Skybox Controller prefab in your scene. Found under `Assets > Prefabs > Vision`
@@ -47,11 +47,12 @@ If you need to create a new animal that is not currently supported by the projec
 
 1. Add your animal name to the `Animal` enum in `AnimalEnums.cs`
 2. Create an empty game object.
-3. Add `AnimalController.cs` to the game object. The required `AnimalVision.cs` and `AnimalMovement.cs` scripts should be added automatically.
+3. Add `AnimalController.cs` to the game object. The required `AnimalVision.cs` script should be added automatically.
 4. Through the inspector, change the animal on `AnimalController.cs` to your new animal.
-4. Adjust the parameters on the `AnimalVision.cs` and `AnimalMovement.cs` scripts. If you find that you need to create a new vision effect or movement, read [this](https://github.com/dali-lab/tarsier-v2/wiki/Creating-New-Vision-Effects-and-Movements).
+4. Adjust the parameters on the `AnimalVision.cs` script. If you find that you need to create a new vision effect or movement, read [this](https://github.com/dali-lab/tarsier-v2/wiki/Creating-New-Vision-Effects-and-Movements).
 5. Add the game object to the list in the `AnimalManager.cs` script on the AnimalManager prefab through the inspector.
 6. Check the world objects in your scene and make sure that they properly support the material effects you need.
+7. Check the `RendererManager` prefab (probably located under the `Vision` game object in the scene) and make sure you have attached the renderer effects scripts that you need.
 7. Check the `SkyboxController` and make sure it supports the effects you need.
 8. Check the lights and audio sources in your scene and make sure the ones that have settings that need to respond to animal switches have `LightController.cs` and `SoundController.cs` scripts on them, and that you have added the settings for your animal.
 
