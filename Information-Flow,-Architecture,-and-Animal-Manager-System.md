@@ -78,7 +78,9 @@ Attach the script on the relevant component. For example, attach `SoundControlle
 
 # Architecture
 
-[Visual](https://www.figma.com/file/RQXoJ7DzNuxUVa5v7UGdB6/Anivision-20X?node-id=270%3A4)
+![Script Summaries](https://i.imgur.com/Oc8Iv4R.png)
+
+[Link to Diagram in Figma](https://www.figma.com/file/RQXoJ7DzNuxUVa5v7UGdB6/Anivision-20X?node-id=423%3A55)
 
 ## Managers and Controllers
 * `AnimalManager.cs`: Manages animal switching and notifying other scripts of animal switching
