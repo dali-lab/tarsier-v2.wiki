@@ -69,9 +69,9 @@ To use a renderer effect in a scene, its corresponding script must be added to t
 ### Main Scripts
 * `RendererController.cs`
 * Any renderer effects you wish to apply:
-  * `RendererEffect.cs`   - The template for renderer effects. Custom renderer effects inherit from this script.  
-  * `BlitEffect.cs`       - A general purpose renderer effect for creating blit effects. It can be used on its own, or as a template for more specific blit effects  
-  * `ColorblindEffect.cs` - The script for the colorblind renderer effect.  
+  * `RendererEffect.cs`: The template for renderer effects. Custom renderer effects inherit from this script.  
+  * `BlitEffect.cs`: A general purpose renderer effect for creating blit effects. It can be used on its own, or as a template for more specific blit effects  
+  * `ColorblindEffect.cs`: The script for the colorblind renderer effect.  
 
 ## Environment Controllers 
 Controls the environment based on animal switch. Connected to animal manager's `AnimalSwitch` event.
