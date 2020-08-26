@@ -74,7 +74,6 @@ Controls the environment based on animal switch. Connected to animal manager's `
 ### Usage
 Attach the script on the relevant component. For example, attach `SoundController.cs` to a game object with an audio source, `LightController.cs` to a game object with a light. Add the settings associated with each animal as needed. If an animal is not provided, it will default to the original settings found on the source.
 
-
 # Architecture
 
 [Visual](https://www.figma.com/file/RQXoJ7DzNuxUVa5v7UGdB6/Anivision-20X?node-id=270%3A4)
