@@ -18,8 +18,8 @@ Create a new scene in Unity. There are a few prefabs that every scene should hav
 ### Other Prefabs To Consider
 - **[SkyboxManager](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow,-Architecture,-and-Animal-Manager-System/#Skybox-Manager)**: If your skybox material needs to change when your animal changes, you need to have the Skybox Controller prefab in your scene. Found under `Assets > Prefabs > Vision`
 - **[RendererManager](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow,-Architecture,-and-Animal-Manager-System/#Skybox-Manager)**: If you have an animal vision that requires renderer effects, you need to have the Renderer Manager prefab in your scene, with the applicable renderer effects scripts attached to it. Found under `Assets > Prefabs > Vision`
-- **[Teleport](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow,-Architecture,-and-Animal-Manager-System/#Teleport)**: The main way to navigate through scenes is usually teleportation, so if your scene supports teleportation, you need to have the `Teleport` prefab in your scene
-- **[Fly](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow,-Architecture,-and-Animal-Manager-System/#Fly)**: If one or more of your animals can fly, you need to have the `Fly` prefab in your scene
+- **[Teleport](https://github.com/dali-lab/tarsier-v2/wiki/Movement#Teleport)**: The main way to navigate through scenes is usually teleportation, so if your scene supports teleportation, you need to have the `Teleport` prefab in your scene
+- **[Fly](https://github.com/dali-lab/tarsier-v2/wiki/Movement#Fly)**: If one or more of your animals can fly, you need to have the `Fly` prefab in your scene
 
 ### Vision
 There are three types of vision effects that are applied: renderer effects, material effects, and skybox effects. Renderer effects are applied to the camera and Material Effects are applied to environment objects in the scene. Skybox effects are applied to the skybox material and are controlled by the `SkyboxController.cs` script. More information on vision effects is [here](https://github.com/dali-lab/tarsier-v2/wiki/Vision-Effects).
