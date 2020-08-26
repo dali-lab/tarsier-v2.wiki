@@ -2,7 +2,7 @@
 
 There are a few things you need to think about when creating a new scene or animal:
 1. **Vision**: What vision effects does each animal support? You may need to adjust world objects, the skybox, or the camera to apply different effects and show all of the different vision capabilities.
-2. **Movement**: How does each animal move? 
+2. **Movement**: What is the movement of the animal that is native to the environment? Currently, we are not switching movement types when users switch visions, so all visions will have the same movements.
 3. **Sound**: Does the sound in the environment differ based on animal?
 4. **Lights**: Do the lighting settings on the lights need to change depending on which animal vision is presented?
 
@@ -17,6 +17,7 @@ Create a new scene in Unity. There are a few prefabs that every scene should hav
 
 ### Other Prefabs To Consider
 - **[SkyboxManager](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow,-Architecture,-and-Animal-Manager-System/#Skybox-Manager)**: If your skybox material needs to change when your animal changes, you need to have the Skybox Controller prefab in your scene. Found under `Assets > Prefabs > Vision`
+- **[RendererManager](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow,-Architecture,-and-Animal-Manager-System/#Skybox-Manager)**: If you have an animal vision that requires renderer effects, you need to have the Renderer Manager prefab in your scene, with the applicable renderer effects scripts attached to it. Found under `Assets > Prefabs > Vision`
 - **[Teleport](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow,-Architecture,-and-Animal-Manager-System/#Teleport)**: The main way to navigate through scenes is usually teleportation, so if your scene supports teleportation, you need to have the `Teleport` prefab in your scene
 - **[Fly](https://github.com/dali-lab/tarsier-v2/wiki/Information-Flow,-Architecture,-and-Animal-Manager-System/#Fly)**: If one or more of your animals can fly, you need to have the `Fly` prefab in your scene
 
@@ -49,7 +50,7 @@ If you need to create a new animal that is not currently supported by the projec
 2. Create an empty game object.
 3. Add `AnimalController.cs` to the game object. The required `AnimalVision.cs` script should be added automatically.
 4. Through the inspector, change the animal on `AnimalController.cs` to your new animal.
-4. Adjust the parameters on the `AnimalVision.cs` script. If you find that you need to create a new vision effect or movement, read [this](https://github.com/dali-lab/tarsier-v2/wiki/Creating-New-Vision-Effects-and-Movements).
+4. Adjust the parameters on the `AnimalVision.cs` script. If you find that you need to create a new vision effect, read [this](https://github.com/dali-lab/tarsier-v2/wiki/Creating-New-Vision-Effects).
 5. Add the game object to the list in the `AnimalManager.cs` script on the AnimalManager prefab through the inspector.
 6. Check the world objects in your scene and make sure that they properly support the material effects you need.
 7. Check the `RendererManager` prefab (probably located under the `Vision` game object in the scene) and make sure you have attached the renderer effects scripts that you need.
