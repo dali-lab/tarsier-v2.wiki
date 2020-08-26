@@ -32,7 +32,7 @@ Renderer effects are vision effects that alter the rendered image created by a c
 
 For more information on the Custom Universal Render Pipelines, read [this](https://github.com/dali-lab/tarsier-v2/wiki/Custom-Universal-Render-Pipelines).
 
-**If you want to create a new vision effect, make sure you follow the steps [here](https://github.com/dali-lab/tarsier-v2/wiki/Creating-New-Vision-Effects-and-Movements).** 
+**If you want to create a new vision effect, make sure you follow the steps [here](https://github.com/dali-lab/tarsier-v2/wiki/Creating-New-Vision-Effects).** 
 
 ### Movement
 You need to make sure that you set your world objects to proper layers so that things that can be teleported to are set on teleportable layers.
