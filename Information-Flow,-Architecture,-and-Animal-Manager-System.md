@@ -1,5 +1,6 @@
 # Information Flow
 
+![Information Flow](https://imgur.com/a/9Twqc1k)
 [Flow Chart](https://www.figma.com/file/RQXoJ7DzNuxUVa5v7UGdB6/Anivision-20X?node-id=342%3A4)
 
 ## Components
