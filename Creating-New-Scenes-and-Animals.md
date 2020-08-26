@@ -28,7 +28,7 @@ There are three types of vision effects that are applied: renderer effects, mate
 To add a material effect on an object in the world, make sure the game object and/or its children have renderers. Add a `MaterialController.cs` script to the gameObject. Then add the specific material effect scripts that you want this object to support (e.g. `UV.cs`, `MaterialSwap.cs`). Change the specific parameters as needed on these scripts.
 
 #### Renderer Effects
-TODO: Fill this out
+Renderer effects are vision effects that alter the rendered image created by a camera. To add a renderer effect to a scene, first ensure the scene contains a `RendererManager` prefab. On the prefab, add scripts for any renderer effects you want the scene to support. (For example, if you wish to include a colorblind effect in the scene, add the `ColorblindEffect.cs` script to the `RendererManager`). These effects will be automatically applied to the camera whenever you are using an animal vision with the associated vision effect.
 
 For more information on the Custom Universal Render Pipelines, read [this](https://github.com/dali-lab/tarsier-v2/wiki/Custom-Universal-Render-Pipelines).
 
