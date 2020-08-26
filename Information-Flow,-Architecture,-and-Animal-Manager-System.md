@@ -10,7 +10,7 @@ The primary components involved in the animal switch system are:
 * [World Objects](#World-Objects)
 * [Skybox Manager Prefab](#Skybox-Manager)
 * [Movement Prefabs](#Movement-Prefabs)
-* [Renderer Controller](#Renderer-Controller)
+* [Renderer Manager](#Renderer-Manager)
 * [Environment Controllers](#Environment-Controllers)
 
 ## Animal Manager
@@ -80,7 +80,7 @@ The Teleport prefab consists of the `TeleportController.cs` script. On the `Tele
 #### Fly
 The Teleport prefab consists of the `FlightController.cs` script. This takes care of moving the headset forward and turning on wind particles and wind sound to simulate flying.
 
-## Renderer Controller
+## Renderer Manager
 TODO: fill this out
 
 ## Environment Controllers 
