@@ -91,18 +91,22 @@ Attach the script on the relevant component. For example, attach `SoundControlle
 
 ## Managers and Controllers
 * `AnimalManager.cs`: Manages animal switching and notifying other scripts of animal switching
-* `AnimalController.cs`: Per-animal controller. Synthesizes information from an animal's `AnimalVision.cs` and `AnimalMovement.cs` scripts so that the Animal Manager can access this information more easily.
+* `AnimalController.cs`: Per-animal controller. Synthesizes information from an animal's `AnimalVision.cs` script so that the Animal Manager can access this information more easily.
 * `MaterialController.cs`: In charge of applying material changes to objects when animal has been switched
+* `RendererController.cs`: In charge of applying renderer effects to the render pipeline when animal has been switched.
 * `SkyboxController.cs`: In charge of applying material changes to skybox materials
 * `SoundController.cs`: In charge of switching sound settings on the assigned audio source
 * `LightController.cs`: In charge of switching light settings on the assigned light source
 
 ## Base/Information Classes:
 * `MaterialEffect.cs`: Inherited by all vision effects that affect a renderer's materials.
+* `RendererEffect.cs`: Inherited by all vision effects that are applied to the render pipeline and affect the camera.
 * `SkyboxEffect.cs`: Inherited by all vision effects that affect a skybox's materials.
 * `VisionParameters.cs`: class that holds all of an animal's vision information so that scripts can access that information on animal switch.
 
 ## Vision Effects:
 * `UV.cs`: A material effect. Inherits from `MaterialEffect.cs`. Applies UV false color to a renderer's materials by getting rid of a material's red channel, switching the green channel to the material's red channel, the blue channel to the green channel, and applying a UV amount to the blue channel.
 * `MaterialSwap.cs`: A material effect. Inherits from `MaterialEffect.cs`. Swaps out materials for the appropriate one based on animal type.
-* `SkyboxSwap.cs`: A skybox effect. Inherits from `SkyboxEffec.cs`. Swaps out skybox materials. 
+* `NectarIntensity.cs`: A material effect. Used to control the sparkle shader that signifies the amount of nectar on flowers.  
+* `SkyboxSwap.cs`: A skybox effect. Inherits from `SkyboxEffec.cs`. Swaps out skybox materials.
+* `ColorblindEffect.cs`: A renderer effect. Applies the specified colorblindness to the render pipeline/camera.
