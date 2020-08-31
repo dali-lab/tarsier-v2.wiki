@@ -107,6 +107,6 @@ Attach the script on the relevant component. For example, attach `SoundControlle
 ## Vision Effects:
 * `UV.cs`: A material effect. Inherits from `MaterialEffect.cs`. Applies UV false color to a renderer's materials by getting rid of a material's red channel, switching the green channel to the material's red channel, the blue channel to the green channel, and applying a UV amount to the blue channel.
 * `MaterialSwap.cs`: A material effect. Inherits from `MaterialEffect.cs`. Swaps out materials for the appropriate one based on animal type.
-* `NectarIntensity.cs`: A material effect. Used to control the sparkle shader that signifies the amount of nectar on flowers.  
+* `SparkleShaderIntensity.cs`: A material effect. Used to control the sparkle shader.  
 * `SkyboxSwap.cs`: A skybox effect. Inherits from `SkyboxEffec.cs`. Swaps out skybox materials.
 * `ColorblindEffect.cs`: A renderer effect. Applies the specified colorblindness to the render pipeline/camera.
