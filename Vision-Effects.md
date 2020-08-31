@@ -7,6 +7,17 @@ Checklist for creating new vision effects can be found [here](https://github.com
 
 ## Material Effects
 
+### Sparkle
+Turns on and off sparkle and changes intensity based on the number of  
+
+#### Parameters
+* `Sparkle Intensity`: amount of sparkle on the object
+
+#### Usage
+1. Add `Sparkle` to vision effects of the `AnimalVision.cs` scripts on the Animal prefab(s) that you want the UV effect for. 
+2. On the object that you want to apply the UV effect, make sure you have attached a `MaterialController.cs` script. 
+3. Attach a `SparkleShaderIntensity.cs` script. In another script, make sure you set the current intensity by using `IncrementSparkle` and `DecreaseSparkle` functions and calling them when the intensity needs to be updated.
+
 ### UV
 The UV false color effect is a per-object effect. It takes the original color of a material and creates a new false color by getting rid of the old color's red channel, swapping the green channel value into the red channel, swapping the blue channel into the green channel, and inputting the UV amount (adjustable per object) into the new color's blue channel. `UV.cs` will go through the game object recursively and change all of the materials to UV false coloring. If it finds a `UV.cs` script on a child object, it will use the parameters on the child's `UV.cs` script instead for the child object's renderer. If your material uses a texture, it will go through the texture pixel-by-pixel, generate a texture that has the false-color effect applied, and switch out the texture for the newly generated texture.
 
@@ -23,7 +34,7 @@ The UV false color effect is a per-object effect. It takes the original color of
 3. Attach a `UV.cs` script and adjust the parameters. If you wish to have specific parameters for a child object, attach a `UV.cs` script on the child object. These parameters will be used for the child object in place of the parameters set on the parent.
 
 ### Material Swap
-In the inspector, you can link what materials a material should swap to given an animal. `MaterialSwap.cs` will go through the game object recursively to find any instances of a material and swap it for the appropriate material given an animal type. If the material is not listed in the inspector, it will switch back to the original material.
+In the inspector, you can link what materials a material should swap to given an animal. `MaterialSwap.cs` will go through the game object recursively to find any instances of a material and swap it for the appropriate material given an animal type. If the material is not listed in the inspector, it will switch back to the original material. *Note: material swap tends to be pretty performance heavy on the Quest*
 
 #### Parameters
 * `Material Groups`: a list of associated materials. Each list item comprises of:
