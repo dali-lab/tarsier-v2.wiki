@@ -17,6 +17,8 @@
 * You can run `adb logcat -s VrApi` on your computer while the Quest is connected to the computer to get information like FPS, etc.
 * Run `adb logcat -s Unity ActivityManager PackageManager dalvikvm DEBUG > out.txt` to output Unity logs to a file called `out.txt`. 
 * Follow this link: https://developer.oculus.com/documentation/unity/unity-sf-debugui/ to use the debug UI that Oculus provides
+* It can be really helpful to just run your app in the editor when you are having trouble debugging using the Oculus Quest.
+* For performance issues, try using the Unity Profiler (shows you CPU and GPU spikes and render times) and Frame Debugger (shows you the order of things rendered and how many batches you have).
 
 ### Streaming
 * Follow [this link](https://www.reddit.com/r/OculusQuest/comments/bviayz/streaming_beat_saberand_everything_else_on_quest/) to download stream the Quest to your computer.
